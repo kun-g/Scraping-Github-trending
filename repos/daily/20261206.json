@@ -1,0 +1,100 @@
+[
+    {
+        "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+        "language": "TypeScript",
+        "name": "Infisical/infisical",
+        "stars": "32120",
+        "url": "https://github.com/Infisical/infisical"
+    },
+    {
+        "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon \u2014 managed from the macOS menu bar",
+        "language": "Python",
+        "name": "jundot/omlx",
+        "stars": "24541",
+        "url": "https://github.com/jundot/omlx"
+    },
+    {
+        "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+        "language": "Python",
+        "name": "unslothai/unsloth",
+        "stars": "81318",
+        "url": "https://github.com/unslothai/unsloth"
+    },
+    {
+        "description": "Skills for Real Engineers. Straight from my .agents directory.",
+        "language": "Shell",
+        "name": "mattpocock/skills",
+        "stars": "340673",
+        "url": "https://github.com/mattpocock/skills"
+    },
+    {
+        "description": "Bitcoin Core integration/staging tree",
+        "language": "C++",
+        "name": "bitcoin/bitcoin",
+        "stars": "91365",
+        "url": "https://github.com/bitcoin/bitcoin"
+    },
+    {
+        "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+        "language": "C++",
+        "name": "Niko1221/Strata",
+        "stars": "52282",
+        "url": "https://github.com/Niko1221/Strata"
+    },
+    {
+        "description": "LLM inference in C/C++",
+        "language": "C++",
+        "name": "ggml-org/llama.cpp",
+        "stars": "137731",
+        "url": "https://github.com/ggml-org/llama.cpp"
+    },
+    {
+        "description": "Cursor plugin specification and official plugins",
+        "language": "TypeScript",
+        "name": "cursor/plugins",
+        "stars": "21962",
+        "url": "https://github.com/cursor/plugins"
+    },
+    {
+        "description": "The Open Standard for Generative UI",
+        "language": "TypeScript",
+        "name": "thesysdev/openui",
+        "stars": "18457",
+        "url": "https://github.com/thesysdev/openui"
+    },
+    {
+        "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+        "language": "Python",
+        "name": "Alishahryar1/free-claude-code",
+        "stars": "77480",
+        "url": "https://github.com/Alishahryar1/free-claude-code"
+    },
+    {
+        "description": "A guide on how to use the Figma MCP server",
+        "language": "Python",
+        "name": "figma/mcp-server-guide",
+        "stars": "2438",
+        "url": "https://github.com/figma/mcp-server-guide"
+    },
+    {
+        "description": "Chrome DevTools for coding agents",
+        "language": "TypeScript",
+        "name": "ChromeDevTools/chrome-devtools-mcp",
+        "stars": "61075",
+        "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+    },
+    {
+        "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+        "language": "N/A",
+        "name": "VoltAgent/awesome-design-md",
+        "stars": "135094",
+        "url": "https://github.com/VoltAgent/awesome-design-md"
+    },
+    {
+        "description": "Self-hostable CRM template for WhatsApp \u2014 shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+        "language": "TypeScript",
+        "name": "ArnasDon/wacrm",
+        "stars": "3331",
+        "url": "https://github.com/ArnasDon/wacrm"
+    }
+]
