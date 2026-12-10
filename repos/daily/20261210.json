@@ -1,0 +1,86 @@
+[
+    {
+        "description": "Production-grade platform for building agentic IM bots - \u751f\u4ea7\u7ea7\u591a\u5e73\u53f0\u667a\u80fd\u673a\u5668\u4eba\u5f00\u53d1\u5e73\u53f0/ Workflow\u3001Agent\u3001\u77e5\u8bc6\u5e93\u7f16\u6392\u3001\u63d2\u4ef6\u7cfb\u7edf / Bots for Discord / Slack / LINE / Telegram / WeChat(\u4f01\u4e1a\u5fae\u4fe1, \u4f01\u5fae\u667a\u80fd\u673a\u5668\u4eba, \u516c\u4f17\u53f7) / \u98de\u4e66 / \u9489\u9489 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+        "language": "Python",
+        "name": "langbot-app/LangBot",
+        "stars": "21229",
+        "url": "https://github.com/langbot-app/LangBot"
+    },
+    {
+        "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+        "language": "Rust",
+        "name": "magnitudedev/magnitude",
+        "stars": "15819",
+        "url": "https://github.com/magnitudedev/magnitude"
+    },
+    {
+        "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+        "language": "JavaScript",
+        "name": "mksglu/context-mode",
+        "stars": "35683",
+        "url": "https://github.com/mksglu/context-mode"
+    },
+    {
+        "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+        "language": "Python",
+        "name": "forcedotcom/sf-skills",
+        "stars": "1252",
+        "url": "https://github.com/forcedotcom/sf-skills"
+    },
+    {
+        "description": "The agent that grows with you",
+        "language": "Python",
+        "name": "NousResearch/hermes-agent",
+        "stars": "269922",
+        "url": "https://github.com/NousResearch/hermes-agent"
+    },
+    {
+        "description": "Hindsight: Agent Memory That Learns",
+        "language": "Python",
+        "name": "hindsightai/hindsight",
+        "stars": "69149",
+        "url": "https://github.com/hindsightai/hindsight"
+    },
+    {
+        "description": "ai\u526f\u4e1a\u8d5a\u94b1\u5927\u96c6\u5408\uff0c\u6559\u4f60\u5982\u4f55\u5229\u7528ai\u505a\u4e00\u4e9b\u526f\u4e1a\u9879\u76ee\uff0c\u8d5a\u53d6\u66f4\u591a\u989d\u5916\u6536\u76ca\u3002The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+        "language": "CSS",
+        "name": "XiaomingX/ai-money-maker-handbook",
+        "stars": "10580",
+        "url": "https://github.com/XiaomingX/ai-money-maker-handbook"
+    },
+    {
+        "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. \ud83d\ude80",
+        "language": "Rust",
+        "name": "zed-industries/gpui",
+        "stars": "4104",
+        "url": "https://github.com/zed-industries/gpui"
+    },
+    {
+        "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server \u2014 live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+        "language": "TypeScript",
+        "name": "koala73/worldmonitor",
+        "stars": "92036",
+        "url": "https://github.com/koala73/worldmonitor"
+    },
+    {
+        "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+        "language": "TypeScript",
+        "name": "MiniMax-AI/minimax-code",
+        "stars": "2820",
+        "url": "https://github.com/MiniMax-AI/minimax-code"
+    },
+    {
+        "description": "Free and Open Source, Distributed, RESTful Search Engine",
+        "language": "Java",
+        "name": "elastic/elasticsearch",
+        "stars": "79347",
+        "url": "https://github.com/elastic/elasticsearch"
+    },
+    {
+        "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+        "language": "TypeScript",
+        "name": "PurpleDoubleD/locally-uncensored",
+        "stars": "6897",
+        "url": "https://github.com/PurpleDoubleD/locally-uncensored"
+    }
+]

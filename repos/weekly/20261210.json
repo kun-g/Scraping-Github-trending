@@ -1,0 +1,135 @@
+[
+    {
+        "description": "The Open Standard for Generative UI",
+        "language": "TypeScript",
+        "name": "thesysdev/openui",
+        "stars": "22324",
+        "url": "https://github.com/thesysdev/openui"
+    },
+    {
+        "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+        "language": "Rust",
+        "name": "magnitudedev/magnitude",
+        "stars": "15819",
+        "url": "https://github.com/magnitudedev/magnitude"
+    },
+    {
+        "description": "Local inference engine optimized for NVIDIA Blackwell",
+        "language": "C++",
+        "name": "jesdga95/basalt",
+        "stars": "5465",
+        "url": "https://github.com/jesdga95/basalt"
+    },
+    {
+        "description": "",
+        "language": "Python",
+        "name": "andrewyng/openworker",
+        "stars": "22764",
+        "url": "https://github.com/andrewyng/openworker"
+    },
+    {
+        "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+        "language": "N/A",
+        "name": "VoltAgent/awesome-design-md",
+        "stars": "138508",
+        "url": "https://github.com/VoltAgent/awesome-design-md"
+    },
+    {
+        "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+        "language": "C++",
+        "name": "Niko1221/Strata",
+        "stars": "59474",
+        "url": "https://github.com/Niko1221/Strata"
+    },
+    {
+        "description": "Bitcoin Core integration/staging tree",
+        "language": "C++",
+        "name": "bitcoin/bitcoin",
+        "stars": "92299",
+        "url": "https://github.com/bitcoin/bitcoin"
+    },
+    {
+        "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+        "language": "TypeScript",
+        "name": "stablyai/orca",
+        "stars": "171695",
+        "url": "https://github.com/stablyai/orca"
+    },
+    {
+        "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon \u2014 managed from the macOS menu bar",
+        "language": "Python",
+        "name": "jundot/omlx",
+        "stars": "25335",
+        "url": "https://github.com/jundot/omlx"
+    },
+    {
+        "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+        "language": "TypeScript",
+        "name": "Infisical/infisical",
+        "stars": "33589",
+        "url": "https://github.com/Infisical/infisical"
+    },
+    {
+        "description": "Laravel Rust is a full-stack web framework for ambitious applications.",
+        "language": "TypeScript",
+        "name": "laravel/rust",
+        "stars": "3072",
+        "url": "https://github.com/laravel/rust"
+    },
+    {
+        "description": "Laravel is a web application framework for building ambitious applications. This is the framework implementation in Rust.",
+        "language": "Rust",
+        "name": "laravel/rust-framework",
+        "stars": "1186",
+        "url": "https://github.com/laravel/rust-framework"
+    },
+    {
+        "description": "Self-hostable CRM template for WhatsApp \u2014 shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+        "language": "TypeScript",
+        "name": "ArnasDon/wacrm",
+        "stars": "4233",
+        "url": "https://github.com/ArnasDon/wacrm"
+    },
+    {
+        "description": "Autonomous Hacking Agent for Red Team",
+        "language": "Python",
+        "name": "BitterSecurity/Decepticon",
+        "stars": "10421",
+        "url": "https://github.com/BitterSecurity/Decepticon"
+    },
+    {
+        "description": "Cursor plugin specification and official plugins",
+        "language": "TypeScript",
+        "name": "cursor/plugins",
+        "stars": "22960",
+        "url": "https://github.com/cursor/plugins"
+    },
+    {
+        "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+        "language": "Python",
+        "name": "unslothai/unsloth",
+        "stars": "83108",
+        "url": "https://github.com/unslothai/unsloth"
+    },
+    {
+        "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+        "language": "JavaScript",
+        "name": "tt-a1i/archify",
+        "stars": "107249",
+        "url": "https://github.com/tt-a1i/archify"
+    },
+    {
+        "description": "A guide on how to use the Figma MCP server",
+        "language": "Python",
+        "name": "figma/mcp-server-guide",
+        "stars": "2552",
+        "url": "https://github.com/figma/mcp-server-guide"
+    },
+    {
+        "description": "Production-grade platform for building agentic IM bots - \u751f\u4ea7\u7ea7\u591a\u5e73\u53f0\u667a\u80fd\u673a\u5668\u4eba\u5f00\u53d1\u5e73\u53f0/ Workflow\u3001Agent\u3001\u77e5\u8bc6\u5e93\u7f16\u6392\u3001\u63d2\u4ef6\u7cfb\u7edf / Bots for Discord / Slack / LINE / Telegram / WeChat(\u4f01\u4e1a\u5fae\u4fe1, \u4f01\u5fae\u667a\u80fd\u673a\u5668\u4eba, \u516c\u4f17\u53f7) / \u98de\u4e66 / \u9489\u9489 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+        "language": "Python",
+        "name": "langbot-app/LangBot",
+        "stars": "21229",
+        "url": "https://github.com/langbot-app/LangBot"
+    }
+]
