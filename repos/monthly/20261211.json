@@ -1,0 +1,128 @@
+[
+    {
+        "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+        "language": "Go",
+        "name": "BaaRai/ARTEX",
+        "stars": "37584",
+        "url": "https://github.com/BaaRai/ARTEX"
+    },
+    {
+        "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+        "language": "Python",
+        "name": "elementalsouls/Claude-BugHunter",
+        "stars": "37507",
+        "url": "https://github.com/elementalsouls/Claude-BugHunter"
+    },
+    {
+        "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+        "language": "TypeScript",
+        "name": "google-labs-code/stitch-skills",
+        "stars": "17809",
+        "url": "https://github.com/google-labs-code/stitch-skills"
+    },
+    {
+        "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
+        "language": "TypeScript",
+        "name": "backnotprop/plannotator",
+        "stars": "17190",
+        "url": "https://github.com/backnotprop/plannotator"
+    },
+    {
+        "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+        "language": "Python",
+        "name": "mvanhorn/last30days-skill",
+        "stars": "83436",
+        "url": "https://github.com/mvanhorn/last30days-skill"
+    },
+    {
+        "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+        "language": "Python",
+        "name": "p-e-w/heretic",
+        "stars": "46747",
+        "url": "https://github.com/p-e-w/heretic"
+    },
+    {
+        "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub:https://clianything.cc/",
+        "language": "Python",
+        "name": "HKUDS/CLI-Anything",
+        "stars": "72674",
+        "url": "https://github.com/HKUDS/CLI-Anything"
+    },
+    {
+        "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. \u00b7 \u4e00\u5957\u7528\u4ee3\u7801\u505a\u7247\u7684\u98ce\u683c\u5de5\u5177\u7bb1\uff1a99 \u79cd\u73b0\u6210\u98ce\u683c\uff0c\u4e5f\u80fd\u505a\u51fa\u4f60\u81ea\u5df1\u7684",
+        "language": "JavaScript",
+        "name": "lemomo-ai/lemo-opuscar",
+        "stars": "28247",
+        "url": "https://github.com/lemomo-ai/lemo-opuscar"
+    },
+    {
+        "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+        "language": "Python",
+        "name": "kajisho5/ffmpeg-skill",
+        "stars": "15905",
+        "url": "https://github.com/kajisho5/ffmpeg-skill"
+    },
+    {
+        "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+        "language": "TypeScript",
+        "name": "pingdotgg/t3code",
+        "stars": "96595",
+        "url": "https://github.com/pingdotgg/t3code"
+    },
+    {
+        "description": "Claude Code skills for equity investors and traders \u2014 market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
+        "language": "Python",
+        "name": "tradermonty/claude-trading-skills",
+        "stars": "10599",
+        "url": "https://github.com/tradermonty/claude-trading-skills"
+    },
+    {
+        "description": "Public repository for Agent Skills",
+        "language": "Python",
+        "name": "anthropics/skills",
+        "stars": "206998",
+        "url": "https://github.com/anthropics/skills"
+    },
+    {
+        "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
+        "language": "TypeScript",
+        "name": "arjun988/blender-skills",
+        "stars": "6793",
+        "url": "https://github.com/arjun988/blender-skills"
+    },
+    {
+        "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
+        "language": "Shell",
+        "name": "obsidianmd/obsidian-skills",
+        "stars": "58069",
+        "url": "https://github.com/obsidianmd/obsidian-skills"
+    },
+    {
+        "description": "\ud83e\udde0 \u4e24\u5c0f\u65f6\u4ece 0 \u8bad\u51fa\u4f60\u7684 64M \u5927\u6a21\u578b\u3002Train your own 64M LLM from scratch in 2 hours.",
+        "language": "Python",
+        "name": "jingyaogong/minimind",
+        "stars": "76553",
+        "url": "https://github.com/jingyaogong/minimind"
+    },
+    {
+        "description": "An agentic skills framework & software development methodology that works.",
+        "language": "Shell",
+        "name": "obra/superpowers",
+        "stars": "336263",
+        "url": "https://github.com/obra/superpowers"
+    },
+    {
+        "description": "Truly independent web browser",
+        "language": "Rust",
+        "name": "LadybirdBrowser/ladybird",
+        "stars": "71358",
+        "url": "https://github.com/LadybirdBrowser/ladybird"
+    },
+    {
+        "description": "Cursor plugin specification and official plugins",
+        "language": "TypeScript",
+        "name": "cursor/plugins",
+        "stars": "23262",
+        "url": "https://github.com/cursor/plugins"
+    }
+]
