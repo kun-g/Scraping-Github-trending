@@ -1,0 +1,86 @@
+[
+    {
+        "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+        "language": "JavaScript",
+        "name": "mksglu/context-mode",
+        "stars": "37467",
+        "url": "https://github.com/mksglu/context-mode"
+    },
+    {
+        "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. \ud83d\ude80",
+        "language": "Rust",
+        "name": "zed-industries/gpui",
+        "stars": "5738",
+        "url": "https://github.com/zed-industries/gpui"
+    },
+    {
+        "description": "AI agents that work in your chats - \u8ba9 AI \u5728\u5bf9\u8bdd\u91cc\u5e72\u6d3b / Workflow\u3001Agent\u3001\u77e5\u8bc6\u5e93\u7f16\u6392\u3001\u63d2\u4ef6\u7cfb\u7edf / Bots for Discord / Slack / LINE / Telegram / WeChat(\u4f01\u4e1a\u5fae\u4fe1, \u4f01\u5fae\u667a\u80fd\u673a\u5668\u4eba, \u516c\u4f17\u53f7) / \u98de\u4e66 / \u9489\u9489 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+        "language": "Python",
+        "name": "langbot-app/LangBot",
+        "stars": "23587",
+        "url": "https://github.com/langbot-app/LangBot"
+    },
+    {
+        "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+        "language": "Go",
+        "name": "BaaRai/ARTEX",
+        "stars": "38634",
+        "url": "https://github.com/BaaRai/ARTEX"
+    },
+    {
+        "description": "",
+        "language": "Lua",
+        "name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+        "stars": "2148",
+        "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2"
+    },
+    {
+        "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+        "language": "JavaScript",
+        "name": "cloudflare/security-audit-skill",
+        "stars": "85890",
+        "url": "https://github.com/cloudflare/security-audit-skill"
+    },
+    {
+        "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server \u2014 live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+        "language": "TypeScript",
+        "name": "koala73/worldmonitor",
+        "stars": "93253",
+        "url": "https://github.com/koala73/worldmonitor"
+    },
+    {
+        "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+        "language": "TypeScript",
+        "name": "CopilotKit/OpenBot",
+        "stars": "15349",
+        "url": "https://github.com/CopilotKit/OpenBot"
+    },
+    {
+        "description": "The agent that grows with you",
+        "language": "Python",
+        "name": "NousResearch/hermes-agent",
+        "stars": "270885",
+        "url": "https://github.com/NousResearch/hermes-agent"
+    },
+    {
+        "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+        "language": "JavaScript",
+        "name": "DietrichGebert/ponytail",
+        "stars": "210043",
+        "url": "https://github.com/DietrichGebert/ponytail"
+    },
+    {
+        "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+        "language": "Go",
+        "name": "weave-os/router",
+        "stars": "6160",
+        "url": "https://github.com/weave-os/router"
+    },
+    {
+        "description": "\u8de8\u5e73\u53f0\u6210\u4eba\u5185\u5bb9\u805a\u5408\u5ba2\u6237\u7aef\uff1a\u56fe\u96c6\u3001\u89c6\u9891\u3001\u97f3\u58f0\u3001\u5c0f\u8bf4\u4e0e\u6e38\u620f\u8d44\u6e90\uff0c\u652f\u6301\u805a\u5408\u641c\u7d22\u3001\u6392\u884c\u699c\u3001\u9605\u8bfb\u64ad\u653e\u3001\u8ba2\u9605\u8ffd\u66f4\u3001\u79bb\u7ebf\u4e0b\u8f7d\u4e0e\u9690\u79c1\u4fdd\u62a4 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+        "language": "TypeScript",
+        "name": "twobirdsfly/Hentai-Park",
+        "stars": "9199",
+        "url": "https://github.com/twobirdsfly/Hentai-Park"
+    }
+]
