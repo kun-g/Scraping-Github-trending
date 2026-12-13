@@ -1,0 +1,86 @@
+[
+    {
+        "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+        "language": "JavaScript",
+        "name": "mksglu/context-mode",
+        "stars": "38413",
+        "url": "https://github.com/mksglu/context-mode"
+    },
+    {
+        "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+        "language": "JavaScript",
+        "name": "DietrichGebert/ponytail",
+        "stars": "211217",
+        "url": "https://github.com/DietrichGebert/ponytail"
+    },
+    {
+        "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+        "language": "JavaScript",
+        "name": "cloudflare/security-audit-skill",
+        "stars": "86627",
+        "url": "https://github.com/cloudflare/security-audit-skill"
+    },
+    {
+        "description": "\u8de8\u5e73\u53f0\u6210\u4eba\u5185\u5bb9\u805a\u5408\u5ba2\u6237\u7aef\uff1a\u56fe\u96c6\u3001\u89c6\u9891\u3001\u97f3\u58f0\u3001\u5c0f\u8bf4\u4e0e\u6e38\u620f\u8d44\u6e90\uff0c\u652f\u6301\u805a\u5408\u641c\u7d22\u3001\u6392\u884c\u699c\u3001\u9605\u8bfb\u64ad\u653e\u3001\u8ba2\u9605\u8ffd\u66f4\u3001\u79bb\u7ebf\u4e0b\u8f7d\u4e0e\u9690\u79c1\u4fdd\u62a4 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+        "language": "TypeScript",
+        "name": "twobirdsfly/Hentai-Park",
+        "stars": "10649",
+        "url": "https://github.com/twobirdsfly/Hentai-Park"
+    },
+    {
+        "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server \u2014 live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+        "language": "TypeScript",
+        "name": "koala73/worldmonitor",
+        "stars": "93806",
+        "url": "https://github.com/koala73/worldmonitor"
+    },
+    {
+        "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+        "language": "TypeScript",
+        "name": "KeygraphHQ/shannon",
+        "stars": "53105",
+        "url": "https://github.com/KeygraphHQ/shannon"
+    },
+    {
+        "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+        "language": "Rust",
+        "name": "AlexsJones/llmfit",
+        "stars": "39985",
+        "url": "https://github.com/AlexsJones/llmfit"
+    },
+    {
+        "description": "The agent that grows with you",
+        "language": "Python",
+        "name": "NousResearch/hermes-agent",
+        "stars": "271373",
+        "url": "https://github.com/NousResearch/hermes-agent"
+    },
+    {
+        "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+        "language": "Python",
+        "name": "shiyu-coder/Kronos",
+        "stars": "48901",
+        "url": "https://github.com/shiyu-coder/Kronos"
+    },
+    {
+        "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+        "language": "Python",
+        "name": "MervinPraison/PraisonAI",
+        "stars": "10155",
+        "url": "https://github.com/MervinPraison/PraisonAI"
+    },
+    {
+        "description": "An OSINT tool to search for accounts by username and email in social networks.",
+        "language": "Python",
+        "name": "antoniaci/blackbird",
+        "stars": "10567",
+        "url": "https://github.com/antoniaci/blackbird"
+    },
+    {
+        "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+        "language": "Go",
+        "name": "abhinavxd/libredesk",
+        "stars": "3829",
+        "url": "https://github.com/abhinavxd/libredesk"
+    }
+]
