@@ -1,0 +1,93 @@
+[
+    {
+        "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+        "language": "TypeScript",
+        "name": "heygen-com/hyperframes",
+        "stars": "102774",
+        "url": "https://github.com/heygen-com/hyperframes"
+    },
+    {
+        "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+        "language": "JavaScript",
+        "name": "mksglu/context-mode",
+        "stars": "39919",
+        "url": "https://github.com/mksglu/context-mode"
+    },
+    {
+        "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+        "language": "Go",
+        "name": "abhinavxd/libredesk",
+        "stars": "4635",
+        "url": "https://github.com/abhinavxd/libredesk"
+    },
+    {
+        "description": "Minecraft 26.3 rewritten in Rust.",
+        "language": "Rust",
+        "name": "horizon-rust/horizon",
+        "stars": "12313",
+        "url": "https://github.com/horizon-rust/horizon"
+    },
+    {
+        "description": "Skills Catalog for Codex",
+        "language": "Python",
+        "name": "openai/skills",
+        "stars": "29658",
+        "url": "https://github.com/openai/skills"
+    },
+    {
+        "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+        "language": "Python",
+        "name": "Alishahryar1/free-claude-code",
+        "stars": "79658",
+        "url": "https://github.com/Alishahryar1/free-claude-code"
+    },
+    {
+        "description": "\u8de8\u5e73\u53f0\u6210\u4eba\u5185\u5bb9\u805a\u5408\u5ba2\u6237\u7aef\uff1a\u56fe\u96c6\u3001\u89c6\u9891\u3001\u97f3\u58f0\u3001\u5c0f\u8bf4\u4e0e\u6e38\u620f\u8d44\u6e90\uff0c\u652f\u6301\u805a\u5408\u641c\u7d22\u3001\u6392\u884c\u699c\u3001\u9605\u8bfb\u64ad\u653e\u3001\u8ba2\u9605\u8ffd\u66f4\u3001\u79bb\u7ebf\u4e0b\u8f7d\u4e0e\u9690\u79c1\u4fdd\u62a4 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+        "language": "TypeScript",
+        "name": "twobirdsfly/Hentai-Park",
+        "stars": "14130",
+        "url": "https://github.com/twobirdsfly/Hentai-Park"
+    },
+    {
+        "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+        "language": "Rust",
+        "name": "AlexsJones/llmfit",
+        "stars": "40555",
+        "url": "https://github.com/AlexsJones/llmfit"
+    },
+    {
+        "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+        "language": "TypeScript",
+        "name": "KeygraphHQ/shannon",
+        "stars": "53797",
+        "url": "https://github.com/KeygraphHQ/shannon"
+    },
+    {
+        "description": "The agent that grows with you",
+        "language": "Python",
+        "name": "NousResearch/hermes-agent",
+        "stars": "272018",
+        "url": "https://github.com/NousResearch/hermes-agent"
+    },
+    {
+        "description": "qBittorrent BitTorrent client",
+        "language": "C++",
+        "name": "qbittorrent/qBittorrent",
+        "stars": "42488",
+        "url": "https://github.com/qbittorrent/qBittorrent"
+    },
+    {
+        "description": "Examples and guides for using the OpenAI API",
+        "language": "Jupyter Notebook",
+        "name": "openai/openai-cookbook",
+        "stars": "77954",
+        "url": "https://github.com/openai/openai-cookbook"
+    },
+    {
+        "description": "Display and control your Android device",
+        "language": "C",
+        "name": "Genymobile/scrcpy",
+        "stars": "157495",
+        "url": "https://github.com/Genymobile/scrcpy"
+    }
+]

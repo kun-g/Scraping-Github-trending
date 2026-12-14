@@ -1,0 +1,128 @@
+[
+    {
+        "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+        "language": "Rust",
+        "name": "magnitudedev/magnitude",
+        "stars": "19360",
+        "url": "https://github.com/magnitudedev/magnitude"
+    },
+    {
+        "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+        "language": "JavaScript",
+        "name": "mksglu/context-mode",
+        "stars": "39919",
+        "url": "https://github.com/mksglu/context-mode"
+    },
+    {
+        "description": "AI agents that work in your chats - \u8ba9 AI \u5728\u5bf9\u8bdd\u91cc\u5e72\u6d3b / Workflow\u3001Agent\u3001Knowledge\u3001Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(\u4f01\u4e1a\u5fae\u4fe1, \u4f01\u5fae\u667a\u80fd\u673a\u5668\u4eba, \u516c\u4f17\u53f7) / \u98de\u4e66 / \u9489\u9489 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+        "language": "Python",
+        "name": "langbot-app/LangBot",
+        "stars": "24650",
+        "url": "https://github.com/langbot-app/LangBot"
+    },
+    {
+        "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+        "language": "Python",
+        "name": "RinDig/icm-architect",
+        "stars": "12182",
+        "url": "https://github.com/RinDig/icm-architect"
+    },
+    {
+        "description": "Autonomous Hacking Agent for Red Team",
+        "language": "Python",
+        "name": "BitterSecurity/Decepticon",
+        "stars": "13023",
+        "url": "https://github.com/BitterSecurity/Decepticon"
+    },
+    {
+        "description": "Local inference engine optimized for NVIDIA Blackwell",
+        "language": "C++",
+        "name": "jesdga95/basalt",
+        "stars": "6983",
+        "url": "https://github.com/jesdga95/basalt"
+    },
+    {
+        "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server \u2014 live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+        "language": "TypeScript",
+        "name": "koala73/worldmonitor",
+        "stars": "94639",
+        "url": "https://github.com/koala73/worldmonitor"
+    },
+    {
+        "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+        "language": "TypeScript",
+        "name": "stablyai/orca",
+        "stars": "181915",
+        "url": "https://github.com/stablyai/orca"
+    },
+    {
+        "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+        "language": "C++",
+        "name": "Niko1221/Strata",
+        "stars": "63137",
+        "url": "https://github.com/Niko1221/Strata"
+    },
+    {
+        "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+        "language": "TypeScript",
+        "name": "PurpleDoubleD/locally-uncensored",
+        "stars": "8899",
+        "url": "https://github.com/PurpleDoubleD/locally-uncensored"
+    },
+    {
+        "description": "The Open Standard for Generative UI",
+        "language": "TypeScript",
+        "name": "thesysdev/openui",
+        "stars": "23582",
+        "url": "https://github.com/thesysdev/openui"
+    },
+    {
+        "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+        "language": "Python",
+        "name": "unslothai/unsloth",
+        "stars": "83962",
+        "url": "https://github.com/unslothai/unsloth"
+    },
+    {
+        "description": "",
+        "language": "Python",
+        "name": "andrewyng/openworker",
+        "stars": "23530",
+        "url": "https://github.com/andrewyng/openworker"
+    },
+    {
+        "description": "Hindsight: Agent Memory That Learns",
+        "language": "Python",
+        "name": "hindsightai/hindsight",
+        "stars": "72907",
+        "url": "https://github.com/hindsightai/hindsight"
+    },
+    {
+        "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+        "language": "Python",
+        "name": "forcedotcom/sf-skills",
+        "stars": "1616",
+        "url": "https://github.com/forcedotcom/sf-skills"
+    },
+    {
+        "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+        "language": "JavaScript",
+        "name": "tt-a1i/archify",
+        "stars": "110022",
+        "url": "https://github.com/tt-a1i/archify"
+    },
+    {
+        "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+        "language": "Python",
+        "name": "ethanplusai/sellbird",
+        "stars": "11091",
+        "url": "https://github.com/ethanplusai/sellbird"
+    },
+    {
+        "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
+        "language": "Swift",
+        "name": "xtool-org/xtool",
+        "stars": "18135",
+        "url": "https://github.com/xtool-org/xtool"
+    }
+]
