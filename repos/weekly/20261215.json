@@ -1,0 +1,121 @@
+[
+    {
+        "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+        "language": "JavaScript",
+        "name": "mksglu/context-mode",
+        "stars": "41034",
+        "url": "https://github.com/mksglu/context-mode"
+    },
+    {
+        "description": "Autonomous Hacking Agent for Red Team",
+        "language": "Python",
+        "name": "BitterSecurity/Decepticon",
+        "stars": "15510",
+        "url": "https://github.com/BitterSecurity/Decepticon"
+    },
+    {
+        "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+        "language": "Rust",
+        "name": "magnitudedev/magnitude",
+        "stars": "20341",
+        "url": "https://github.com/magnitudedev/magnitude"
+    },
+    {
+        "description": "AI agents that work in your chats - \u8ba9 AI \u5728\u5bf9\u8bdd\u91cc\u5e72\u6d3b / Workflow\u3001Agent\u3001Knowledge\u3001Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(\u4f01\u4e1a\u5fae\u4fe1, \u4f01\u5fae\u667a\u80fd\u673a\u5668\u4eba, \u516c\u4f17\u53f7) / \u98de\u4e66 / \u9489\u9489 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+        "language": "Python",
+        "name": "langbot-app/LangBot",
+        "stars": "25016",
+        "url": "https://github.com/langbot-app/LangBot"
+    },
+    {
+        "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server \u2014 live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+        "language": "TypeScript",
+        "name": "koala73/worldmonitor",
+        "stars": "94954",
+        "url": "https://github.com/koala73/worldmonitor"
+    },
+    {
+        "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+        "language": "TypeScript",
+        "name": "PurpleDoubleD/locally-uncensored",
+        "stars": "9297",
+        "url": "https://github.com/PurpleDoubleD/locally-uncensored"
+    },
+    {
+        "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+        "language": "Python",
+        "name": "RinDig/icm-architect",
+        "stars": "12667",
+        "url": "https://github.com/RinDig/icm-architect"
+    },
+    {
+        "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+        "language": "TypeScript",
+        "name": "stablyai/orca",
+        "stars": "185621",
+        "url": "https://github.com/stablyai/orca"
+    },
+    {
+        "description": "Local inference engine optimized for NVIDIA Blackwell",
+        "language": "C++",
+        "name": "jesdga95/basalt",
+        "stars": "7347",
+        "url": "https://github.com/jesdga95/basalt"
+    },
+    {
+        "description": "Hindsight: Agent Memory That Learns",
+        "language": "Python",
+        "name": "hindsightai/hindsight",
+        "stars": "73646",
+        "url": "https://github.com/hindsightai/hindsight"
+    },
+    {
+        "description": "Local UI to run and train LLMs and diffusion models fast. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+        "language": "Python",
+        "name": "unslothai/unsloth",
+        "stars": "84178",
+        "url": "https://github.com/unslothai/unsloth"
+    },
+    {
+        "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+        "language": "Python",
+        "name": "forcedotcom/sf-skills",
+        "stars": "1666",
+        "url": "https://github.com/forcedotcom/sf-skills"
+    },
+    {
+        "description": "The agent that grows with you",
+        "language": "Python",
+        "name": "NousResearch/hermes-agent",
+        "stars": "272869",
+        "url": "https://github.com/NousResearch/hermes-agent"
+    },
+    {
+        "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+        "language": "Rust",
+        "name": "flectar/mail",
+        "stars": "4743",
+        "url": "https://github.com/flectar/mail"
+    },
+    {
+        "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+        "language": "JavaScript",
+        "name": "DietrichGebert/ponytail",
+        "stars": "213785",
+        "url": "https://github.com/DietrichGebert/ponytail"
+    },
+    {
+        "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+        "language": "C++",
+        "name": "Niko1221/Strata",
+        "stars": "64120",
+        "url": "https://github.com/Niko1221/Strata"
+    },
+    {
+        "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+        "language": "JavaScript",
+        "name": "tt-a1i/archify",
+        "stars": "110822",
+        "url": "https://github.com/tt-a1i/archify"
+    }
+]
