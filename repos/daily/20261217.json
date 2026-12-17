@@ -1,0 +1,86 @@
+[
+    {
+        "description": "OpenAI Plugins",
+        "language": "JavaScript",
+        "name": "openai/plugins",
+        "stars": "10342",
+        "url": "https://github.com/openai/plugins"
+    },
+    {
+        "description": "A fast, native Microsoft Teams chat client.",
+        "language": "Rust",
+        "name": "danieldaeschle/rusty-teams",
+        "stars": "2701",
+        "url": "https://github.com/danieldaeschle/rusty-teams"
+    },
+    {
+        "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+        "language": "TypeScript",
+        "name": "heygen-com/hyperframes",
+        "stars": "108880",
+        "url": "https://github.com/heygen-com/hyperframes"
+    },
+    {
+        "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+        "language": "HTML",
+        "name": "shanraisshan/claude-code-best-practice",
+        "stars": "71546",
+        "url": "https://github.com/shanraisshan/claude-code-best-practice"
+    },
+    {
+        "description": "Skills for Real Engineers. Straight from my .agents directory.",
+        "language": "Shell",
+        "name": "mattpocock/skills",
+        "stars": "349874",
+        "url": "https://github.com/mattpocock/skills"
+    },
+    {
+        "description": "Autonomous Hacking Agent for Red Team",
+        "language": "Python",
+        "name": "BitterSecurity/Decepticon",
+        "stars": "18193",
+        "url": "https://github.com/BitterSecurity/Decepticon"
+    },
+    {
+        "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+        "language": "C#",
+        "name": "Zaneris/passenger",
+        "stars": "1948",
+        "url": "https://github.com/Zaneris/passenger"
+    },
+    {
+        "description": "Minecraft 26.3 rewritten in Rust.",
+        "language": "Rust",
+        "name": "horizon-rust/horizon",
+        "stars": "14925",
+        "url": "https://github.com/horizon-rust/horizon"
+    },
+    {
+        "description": "",
+        "language": "Python",
+        "name": "jamwithai/production-agentic-rag-course",
+        "stars": "10996",
+        "url": "https://github.com/jamwithai/production-agentic-rag-course"
+    },
+    {
+        "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+        "language": "Python",
+        "name": "vllm-project/vllm-ascend",
+        "stars": "3401",
+        "url": "https://github.com/vllm-project/vllm-ascend"
+    },
+    {
+        "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+        "language": "Go",
+        "name": "aquasecurity/trivy",
+        "stars": "40561",
+        "url": "https://github.com/aquasecurity/trivy"
+    },
+    {
+        "description": "\u26a1\ufe0f Express inspired web framework written in Go",
+        "language": "Go",
+        "name": "gofiber/fiber",
+        "stars": "40752",
+        "url": "https://github.com/gofiber/fiber"
+    }
+]
