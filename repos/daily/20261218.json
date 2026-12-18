@@ -1,0 +1,79 @@
+[
+    {
+        "description": "OpenAI Plugins",
+        "language": "JavaScript",
+        "name": "openai/plugins",
+        "stars": "11430",
+        "url": "https://github.com/openai/plugins"
+    },
+    {
+        "description": "Skills for Real Engineers. Straight from my .agents directory.",
+        "language": "Shell",
+        "name": "mattpocock/skills",
+        "stars": "351069",
+        "url": "https://github.com/mattpocock/skills"
+    },
+    {
+        "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+        "language": "HTML",
+        "name": "shanraisshan/claude-code-best-practice",
+        "stars": "72713",
+        "url": "https://github.com/shanraisshan/claude-code-best-practice"
+    },
+    {
+        "description": "Skills for the Gemini API, SDK and model/agent interactions",
+        "language": "Python",
+        "name": "google-gemini/gemini-skills",
+        "stars": "6103",
+        "url": "https://github.com/google-gemini/gemini-skills"
+    },
+    {
+        "description": "A fast, native Microsoft Teams chat client.",
+        "language": "Rust",
+        "name": "danieldaeschle/rusty-teams",
+        "stars": "3101",
+        "url": "https://github.com/danieldaeschle/rusty-teams"
+    },
+    {
+        "description": "\u26a1\ufe0f Express inspired web framework written in Go",
+        "language": "Go",
+        "name": "gofiber/fiber",
+        "stars": "41014",
+        "url": "https://github.com/gofiber/fiber"
+    },
+    {
+        "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+        "language": "Python",
+        "name": "commaai/openpilot",
+        "stars": "65445",
+        "url": "https://github.com/commaai/openpilot"
+    },
+    {
+        "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+        "language": "Go",
+        "name": "aquasecurity/trivy",
+        "stars": "40872",
+        "url": "https://github.com/aquasecurity/trivy"
+    },
+    {
+        "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
+        "language": "C#",
+        "name": "Zaneris/passenger",
+        "stars": "2193",
+        "url": "https://github.com/Zaneris/passenger"
+    },
+    {
+        "description": "Autonomous Hacking Agent for Red Team",
+        "language": "Python",
+        "name": "BitterSecurity/Decepticon",
+        "stars": "19345",
+        "url": "https://github.com/BitterSecurity/Decepticon"
+    },
+    {
+        "description": "An agentic skills framework & software development methodology that works.",
+        "language": "Shell",
+        "name": "obra/superpowers",
+        "stars": "339897",
+        "url": "https://github.com/obra/superpowers"
+    }
+]
