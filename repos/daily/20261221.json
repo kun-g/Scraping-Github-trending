@@ -1,0 +1,93 @@
+[
+    {
+        "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+        "language": "Python",
+        "name": "google/GNM",
+        "stars": "4606",
+        "url": "https://github.com/google/GNM"
+    },
+    {
+        "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+        "language": "JavaScript",
+        "name": "HiveForensics-AI/knolo-core",
+        "stars": "916",
+        "url": "https://github.com/HiveForensics-AI/knolo-core"
+    },
+    {
+        "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+        "language": "TypeScript",
+        "name": "Leonxlnx/cinetic",
+        "stars": "7253",
+        "url": "https://github.com/Leonxlnx/cinetic"
+    },
+    {
+        "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+        "language": "TypeScript",
+        "name": "ag-ui-protocol/ag-ui",
+        "stars": "23460",
+        "url": "https://github.com/ag-ui-protocol/ag-ui"
+    },
+    {
+        "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+        "language": "Rust",
+        "name": "1jehuang/jcode",
+        "stars": "23155",
+        "url": "https://github.com/1jehuang/jcode"
+    },
+    {
+        "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+        "language": "C",
+        "name": "antirez/ds4",
+        "stars": "25109",
+        "url": "https://github.com/antirez/ds4"
+    },
+    {
+        "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+        "language": "Python",
+        "name": "sickn33/agentic-awesome-skills",
+        "stars": "52938",
+        "url": "https://github.com/sickn33/agentic-awesome-skills"
+    },
+    {
+        "description": "",
+        "language": "Python",
+        "name": "google-research/harness2",
+        "stars": "31109",
+        "url": "https://github.com/google-research/harness2"
+    },
+    {
+        "description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface \u2014 from SQLi to shellcode, EDR evasion to exploit development.",
+        "language": "Python",
+        "name": "SnailSploit/Claude-Red",
+        "stars": "13068",
+        "url": "https://github.com/SnailSploit/Claude-Red"
+    },
+    {
+        "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+        "language": "Rust",
+        "name": "fastrepl/anarlog",
+        "stars": "11931",
+        "url": "https://github.com/fastrepl/anarlog"
+    },
+    {
+        "description": "High performance self-hosted photo and video management solution.",
+        "language": "TypeScript",
+        "name": "immich-app/immich",
+        "stars": "123105",
+        "url": "https://github.com/immich-app/immich"
+    },
+    {
+        "description": "The #1 Open Source Pentest Harness",
+        "language": "TypeScript",
+        "name": "openhackai/OpenHack",
+        "stars": "3142",
+        "url": "https://github.com/openhackai/OpenHack"
+    },
+    {
+        "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative \u2014 voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+        "language": "Python",
+        "name": "debpalash/VoiceStudio",
+        "stars": "131781",
+        "url": "https://github.com/debpalash/VoiceStudio"
+    }
+]
