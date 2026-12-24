@@ -1,0 +1,128 @@
+[
+    {
+        "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+        "language": "Go",
+        "name": "BaaRai/ARTEX",
+        "stars": "50972",
+        "url": "https://github.com/BaaRai/ARTEX"
+    },
+    {
+        "description": "OpenAI Plugins",
+        "language": "JavaScript",
+        "name": "openai/plugins",
+        "stars": "12973",
+        "url": "https://github.com/openai/plugins"
+    },
+    {
+        "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+        "language": "Python",
+        "name": "p-e-w/heretic",
+        "stars": "49760",
+        "url": "https://github.com/p-e-w/heretic"
+    },
+    {
+        "description": "A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+        "language": "Python",
+        "name": "elementalsouls/Claude-BugHunter",
+        "stars": "40634",
+        "url": "https://github.com/elementalsouls/Claude-BugHunter"
+    },
+    {
+        "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+        "language": "TypeScript",
+        "name": "stablyai/orca",
+        "stars": "208595",
+        "url": "https://github.com/stablyai/orca"
+    },
+    {
+        "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+        "language": "Python",
+        "name": "mvanhorn/last30days-skill",
+        "stars": "87152",
+        "url": "https://github.com/mvanhorn/last30days-skill"
+    },
+    {
+        "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+        "language": "N/A",
+        "name": "VoltAgent/awesome-design-md",
+        "stars": "145235",
+        "url": "https://github.com/VoltAgent/awesome-design-md"
+    },
+    {
+        "description": "Skills for the Gemini API, SDK and model/agent interactions",
+        "language": "Python",
+        "name": "google-gemini/gemini-skills",
+        "stars": "7920",
+        "url": "https://github.com/google-gemini/gemini-skills"
+    },
+    {
+        "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+        "language": "HTML",
+        "name": "MengTo/Skills",
+        "stars": "13743",
+        "url": "https://github.com/MengTo/Skills"
+    },
+    {
+        "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+        "language": "JavaScript",
+        "name": "mksglu/context-mode",
+        "stars": "44192",
+        "url": "https://github.com/mksglu/context-mode"
+    },
+    {
+        "description": "Cursor plugin specification and official plugins",
+        "language": "TypeScript",
+        "name": "cursor/plugins",
+        "stars": "27435",
+        "url": "https://github.com/cursor/plugins"
+    },
+    {
+        "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+        "language": "TypeScript",
+        "name": "pingdotgg/t3code",
+        "stars": "110058",
+        "url": "https://github.com/pingdotgg/t3code"
+    },
+    {
+        "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub:https://clianything.cc/",
+        "language": "Python",
+        "name": "HKUDS/CLI-Anything",
+        "stars": "75622",
+        "url": "https://github.com/HKUDS/CLI-Anything"
+    },
+    {
+        "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. \u00b7 \u4e00\u5957\u7528\u4ee3\u7801\u505a\u7247\u7684\u98ce\u683c\u5de5\u5177\u7bb1\uff1a99 \u79cd\u73b0\u6210\u98ce\u683c\uff0c\u4e5f\u80fd\u505a\u51fa\u4f60\u81ea\u5df1\u7684",
+        "language": "JavaScript",
+        "name": "lemomo-ai/lemo-opuscar",
+        "stars": "32640",
+        "url": "https://github.com/lemomo-ai/lemo-opuscar"
+    },
+    {
+        "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+        "language": "TypeScript",
+        "name": "google-labs-code/stitch-skills",
+        "stars": "18860",
+        "url": "https://github.com/google-labs-code/stitch-skills"
+    },
+    {
+        "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
+        "language": "TypeScript",
+        "name": "heygen-com/hyperframes",
+        "stars": "113000",
+        "url": "https://github.com/heygen-com/hyperframes"
+    },
+    {
+        "description": "Public repository for Agent Skills",
+        "language": "Python",
+        "name": "anthropics/skills",
+        "stars": "211378",
+        "url": "https://github.com/anthropics/skills"
+    },
+    {
+        "description": "The Open Standard for Generative UI",
+        "language": "TypeScript",
+        "name": "thesysdev/openui",
+        "stars": "25066",
+        "url": "https://github.com/thesysdev/openui"
+    }
+]
