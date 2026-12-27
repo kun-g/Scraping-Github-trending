@@ -1,0 +1,107 @@
+[
+    {
+        "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+        "language": "Python",
+        "name": "google/GNM",
+        "stars": "10240",
+        "url": "https://github.com/google/GNM"
+    },
+    {
+        "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+        "language": "TypeScript",
+        "name": "Leonxlnx/cinetic",
+        "stars": "13824",
+        "url": "https://github.com/Leonxlnx/cinetic"
+    },
+    {
+        "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+        "language": "Python",
+        "name": "kalil0321/reverse-api-engineer",
+        "stars": "13143",
+        "url": "https://github.com/kalil0321/reverse-api-engineer"
+    },
+    {
+        "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+        "language": "C++",
+        "name": "deepseek-ai/3FS",
+        "stars": "12896",
+        "url": "https://github.com/deepseek-ai/3FS"
+    },
+    {
+        "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+        "language": "Rust",
+        "name": "fastrepl/anarlog",
+        "stars": "14702",
+        "url": "https://github.com/fastrepl/anarlog"
+    },
+    {
+        "description": "the LLM vulnerability scanner",
+        "language": "Python",
+        "name": "NVIDIA/garak",
+        "stars": "13386",
+        "url": "https://github.com/NVIDIA/garak"
+    },
+    {
+        "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+        "language": "Python",
+        "name": "HKUDS/Vibe-Trading",
+        "stars": "44018",
+        "url": "https://github.com/HKUDS/Vibe-Trading"
+    },
+    {
+        "description": "3,978+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+        "language": "Python",
+        "name": "sickn33/agentic-awesome-skills",
+        "stars": "55242",
+        "url": "https://github.com/sickn33/agentic-awesome-skills"
+    },
+    {
+        "description": "\ud83d\udce1 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | \u7528 AI \u6784\u5efa\u4f60\u4e13\u5c5e\u7684\u65b0\u95fb\u96f7\u8fbe",
+        "language": "Python",
+        "name": "Thysrael/Horizon",
+        "stars": "19842",
+        "url": "https://github.com/Thysrael/Horizon"
+    },
+    {
+        "description": "High performance self-hosted photo and video management solution.",
+        "language": "TypeScript",
+        "name": "immich-app/immich",
+        "stars": "124329",
+        "url": "https://github.com/immich-app/immich"
+    },
+    {
+        "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+        "language": "HTML",
+        "name": "shanraisshan/claude-code-best-practice",
+        "stars": "76206",
+        "url": "https://github.com/shanraisshan/claude-code-best-practice"
+    },
+    {
+        "description": "\u73b0\u4ee3 Windows \u4efb\u52a1\u7ba1\u7406\u5668 \u00b7 A modern task manager for Windows, built with Rust and GPUI Kit.",
+        "language": "Rust",
+        "name": "Ray-lea/Argus",
+        "stars": "38893",
+        "url": "https://github.com/Ray-lea/Argus"
+    },
+    {
+        "description": "real time face swap and one-click video deepfake with only a single image",
+        "language": "Python",
+        "name": "hacksider/Deep-Live-Cam",
+        "stars": "102489",
+        "url": "https://github.com/hacksider/Deep-Live-Cam"
+    },
+    {
+        "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+        "language": "Python",
+        "name": "mlflow/mlflow",
+        "stars": "30549",
+        "url": "https://github.com/mlflow/mlflow"
+    },
+    {
+        "description": "UI motion agent, a library of 66+ crafted transitions, skills that fits your workflow.",
+        "language": "HTML",
+        "name": "Jakubantalik/transitions.dev",
+        "stars": "8211",
+        "url": "https://github.com/Jakubantalik/transitions.dev"
+    }
+]
