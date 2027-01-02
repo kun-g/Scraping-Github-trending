@@ -1,0 +1,100 @@
+[
+    {
+        "description": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled.",
+        "language": "Python",
+        "name": "0x0funky/agent-sprite-forge",
+        "stars": "16810",
+        "url": "https://github.com/0x0funky/agent-sprite-forge"
+    },
+    {
+        "description": "\ud83d\udce1 Your personal AI news radar. Less noise, more signal. | \u7528 AI \u6784\u5efa\u4f60\u4e13\u5c5e\u7684\u65b0\u95fb\u96f7\u8fbe",
+        "language": "Python",
+        "name": "Thysrael/Horizon",
+        "stars": "25334",
+        "url": "https://github.com/Thysrael/Horizon"
+    },
+    {
+        "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+        "language": "Python",
+        "name": "opendatalab/MinerU",
+        "stars": "91066",
+        "url": "https://github.com/opendatalab/MinerU"
+    },
+    {
+        "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+        "language": "Python",
+        "name": "kalil0321/reverse-api-engineer",
+        "stars": "18528",
+        "url": "https://github.com/kalil0321/reverse-api-engineer"
+    },
+    {
+        "description": "Autonomous Hacking Agent for Red Team",
+        "language": "Python",
+        "name": "BitterSecurity/Decepticon",
+        "stars": "34434",
+        "url": "https://github.com/BitterSecurity/Decepticon"
+    },
+    {
+        "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu \u2014 one CLI, zero API fees.",
+        "language": "Python",
+        "name": "Panniantong/Agent-Reach",
+        "stars": "132299",
+        "url": "https://github.com/Panniantong/Agent-Reach"
+    },
+    {
+        "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin \u2014 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (\u4e2d\u6587 / EN / \u0e44\u0e17\u0e22)",
+        "language": "TypeScript",
+        "name": "anhao/ai-pose-gallery-zh",
+        "stars": "14050",
+        "url": "https://github.com/anhao/ai-pose-gallery-zh"
+    },
+    {
+        "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+        "language": "Python",
+        "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+        "stars": "178080",
+        "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+    },
+    {
+        "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+        "language": "TypeScript",
+        "name": "shinyobjectz/raea",
+        "stars": "10382",
+        "url": "https://github.com/shinyobjectz/raea"
+    },
+    {
+        "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+        "language": "Python",
+        "name": "sergebulaev/linkedin-skills",
+        "stars": "9992",
+        "url": "https://github.com/sergebulaev/linkedin-skills"
+    },
+    {
+        "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+        "language": "Python",
+        "name": "OpenBMB/VoxCPM",
+        "stars": "47309",
+        "url": "https://github.com/OpenBMB/VoxCPM"
+    },
+    {
+        "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+        "language": "Python",
+        "name": "bytedance/deer-flow",
+        "stars": "88657",
+        "url": "https://github.com/bytedance/deer-flow"
+    },
+    {
+        "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+        "language": "C",
+        "name": "Gamer92000/echo-dot-assist",
+        "stars": "4967",
+        "url": "https://github.com/Gamer92000/echo-dot-assist"
+    },
+    {
+        "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+        "language": "Python",
+        "name": "NVIDIA/warp",
+        "stars": "9106",
+        "url": "https://github.com/NVIDIA/warp"
+    }
+]
